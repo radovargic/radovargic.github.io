@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="sk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Radoslav Vargic – projekty</title>
+  <meta name="description" content="Webové aplikácie Radoslava Vargica: editory diagramov Graphviz a Mermaid a pomocník pre slovenský Scrabble.">
+  <style>
+:root {
+  --bg: #eef1f0;
+  --surface: #ffffff;
+  --ink: #16302b;
+  --muted: #5b6e69;
+  --line: #d3dcd9;
+  --accent: #1c5d52;
+  --font-display: "Avenir Next", "Segoe UI Variable Display", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  --font-body: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0f1715; --surface: #16201e; --ink: #e4ece9; --muted: #93a5a0; --line: #2a3834; --accent: #6fc2b2;
+    color-scheme: dark;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--bg); color: var(--ink);
+  font-family: var(--font-body); font-size: 16px; line-height: 1.5;
+  padding: 48px 16px 40px;
+}
+.wrap { max-width: 720px; margin: 0 auto; display: flex; flex-direction: column; gap: 28px; }
+h1 { font: 800 2rem/1.1 var(--font-display); letter-spacing: -0.01em; margin: 0; }
+header p { margin: 8px 0 0; color: var(--muted); max-width: 56ch; }
+.projekty { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
+.projekt {
+  background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 18px 20px;
+  display: flex; flex-direction: column; gap: 6px;
+}
+.projekt h2 { margin: 0; font: 700 1.2rem/1.25 var(--font-display); }
+.projekt h2 a { color: var(--ink); text-decoration: none; }
+.projekt h2 a::after { content: " →"; color: var(--accent); }
+.projekt h2 a:hover { color: var(--accent); }
+.projekt p { margin: 0; color: var(--muted); }
+.projekt .odkazy { display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: 0.9rem; }
+.projekt .odkazy a { color: var(--accent); font-weight: 600; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 0.85rem; color: var(--muted); }
+footer a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <h1>Radoslav Vargic</h1>
+      <p>Webové aplikácie, ktoré bežia priamo v prehliadači.</p>
+    </header>
+
+    <ul class="projekty">
+      <li class="projekt">
+        <h2><a href="pomocnik-pre-scrabble/">Pomocník pre Scrabble</a></h2>
+        <p>Neoficiálna pomôcka pre slovenský Scrabble: overovanie slov a skladanie slov zo stojana nad slovníkom El Siňo, ktorý si načíta používateľ.</p>
+        <div class="odkazy">
+          <a href="pomocnik-pre-scrabble/">Otvoriť aplikáciu</a>
+          <a href="https://github.com/radovargic/pomocnik-pre-scrabble">Zdrojový kód</a>
+        </div>
+      </li>
+      <li class="projekt">
+        <h2><a href="mermaid-editor-web/">Mermaid Editor</a></h2>
+        <p>Offline vizuálny editor diagramov Mermaid (flowchart), webová aplikácia aj aplikácia pre macOS, po anglicky aj po slovensky.</p>
+        <div class="odkazy">
+          <a href="mermaid-editor-web/">Otvoriť aplikáciu</a>
+          <a href="https://github.com/radovargic/mermaid-editor-web">Zdrojový kód</a>
+        </div>
+      </li>
+      <li class="projekt">
+        <h2><a href="graphviz-editor-web/">Graphviz Editor</a></h2>
+        <p>Offline vizuálny editor grafov Graphviz (DOT), webová aplikácia aj aplikácia pre macOS, po anglicky aj po slovensky.</p>
+        <div class="odkazy">
+          <a href="graphviz-editor-web/">Otvoriť aplikáciu</a>
+          <a href="https://github.com/radovargic/graphviz-editor-web">Zdrojový kód</a>
+        </div>
+      </li>
+    </ul>
+
+    <footer>Všetky projekty sú na <a href="https://github.com/radovargic">github.com/radovargic</a>.</footer>
+  </main>
+</body>
+</html>
