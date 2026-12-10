@@ -1,0 +1,56 @@
+:root {
+  --bg: #eef1f0;
+  --surface: #ffffff;
+  --ink: #16302b;
+  --muted: #5b6e69;
+  --line: #d3dcd9;
+  --accent: #1c5d52;
+  --font-display: "Avenir Next", "Segoe UI Variable Display", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  --font-body: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0f1715; --surface: #16201e; --ink: #e4ece9; --muted: #93a5a0; --line: #2a3834; --accent: #6fc2b2;
+    color-scheme: dark;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--bg); color: var(--ink);
+  font-family: var(--font-body); font-size: 16px; line-height: 1.5;
+  padding: 48px 16px 40px;
+}
+.wrap { max-width: 720px; margin: 0 auto; display: flex; flex-direction: column; gap: 28px; }
+h1 { font: 800 2rem/1.1 var(--font-display); letter-spacing: -0.01em; margin: 0; }
+header {
+  display: flex; flex-wrap: wrap; align-items: flex-start;
+  justify-content: space-between; gap: 12px 20px;
+}
+header p { margin: 8px 0 0; color: var(--muted); max-width: 56ch; }
+.language-switch {
+  display: inline-flex; gap: 2px; padding: 3px;
+  background: var(--surface); border: 1px solid var(--line); border-radius: 10px;
+  font-size: 0.875rem; font-weight: 600;
+}
+.language-switch a {
+  padding: 5px 9px; border-radius: 6px; color: var(--ink); text-decoration: none;
+}
+.language-switch a:hover { text-decoration: underline; }
+.language-switch a[aria-current="page"] { background: var(--accent); color: var(--bg); }
+.projekty { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
+.projekt {
+  background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 18px 20px;
+  display: flex; flex-direction: column; gap: 6px;
+}
+.projekt h2 { margin: 0; font: 700 1.2rem/1.25 var(--font-display); }
+.projekt h2 a { color: var(--ink); text-decoration: none; }
+.projekt h2 a::after { content: " →"; color: var(--accent); }
+.projekt h2 a:hover { color: var(--accent); }
+.projekt p { margin: 0; color: var(--muted); }
+.projekt .odkazy { display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: 0.9rem; }
+.projekt .odkazy a { color: var(--accent); font-weight: 600; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 0.85rem; color: var(--muted); }
+footer a { color: var(--accent); }

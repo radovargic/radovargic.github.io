@@ -1,106 +1,73 @@
 <!doctype html>
-<html lang="sk">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Radoslav Vargic – projekty</title>
-  <meta name="description" content="Webové aplikácie Radoslava Vargica: editory diagramov Graphviz a Mermaid, Markdown editor s históriou, pomocník pre slovenský Scrabble a mínolovka bez hádania.">
-  <style>
-:root {
-  --bg: #eef1f0;
-  --surface: #ffffff;
-  --ink: #16302b;
-  --muted: #5b6e69;
-  --line: #d3dcd9;
-  --accent: #1c5d52;
-  --font-display: "Avenir Next", "Segoe UI Variable Display", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
-  --font-body: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-  color-scheme: light;
-}
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #0f1715; --surface: #16201e; --ink: #e4ece9; --muted: #93a5a0; --line: #2a3834; --accent: #6fc2b2;
-    color-scheme: dark;
-  }
-}
-* { box-sizing: border-box; }
-html { -webkit-text-size-adjust: 100%; }
-body {
-  margin: 0; background: var(--bg); color: var(--ink);
-  font-family: var(--font-body); font-size: 16px; line-height: 1.5;
-  padding: 48px 16px 40px;
-}
-.wrap { max-width: 720px; margin: 0 auto; display: flex; flex-direction: column; gap: 28px; }
-h1 { font: 800 2rem/1.1 var(--font-display); letter-spacing: -0.01em; margin: 0; }
-header p { margin: 8px 0 0; color: var(--muted); max-width: 56ch; }
-.projekty { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
-.projekt {
-  background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 18px 20px;
-  display: flex; flex-direction: column; gap: 6px;
-}
-.projekt h2 { margin: 0; font: 700 1.2rem/1.25 var(--font-display); }
-.projekt h2 a { color: var(--ink); text-decoration: none; }
-.projekt h2 a::after { content: " →"; color: var(--accent); }
-.projekt h2 a:hover { color: var(--accent); }
-.projekt p { margin: 0; color: var(--muted); }
-.projekt .odkazy { display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: 0.9rem; }
-.projekt .odkazy a { color: var(--accent); font-weight: 600; }
-a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
-footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 0.85rem; color: var(--muted); }
-footer a { color: var(--accent); }
-  </style>
+  <title>Radoslav Vargic – Projects</title>
+  <meta name="description" content="Web apps by Radoslav Vargic: Graphviz and Mermaid diagram editors, a Markdown editor with revision history, a Slovak Scrabble helper, and no-guess Minesweeper.">
+  <link rel="canonical" href="https://radovargic.github.io/">
+  <link rel="alternate" hreflang="en" href="https://radovargic.github.io/">
+  <link rel="alternate" hreflang="sk" href="https://radovargic.github.io/sk/">
+  <link rel="alternate" hreflang="x-default" href="https://radovargic.github.io/">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <main class="wrap">
     <header>
-      <h1>Radoslav Vargic</h1>
-      <p>Webové aplikácie, ktoré bežia priamo v prehliadači.</p>
+      <div>
+        <h1>Radoslav Vargic</h1>
+        <p>Web apps that run directly in your browser.</p>
+      </div>
+      <nav class="language-switch" aria-label="Language">
+        <a href="./" lang="en" hreflang="en" aria-current="page">English</a>
+        <a href="sk/" lang="sk" hreflang="sk">Slovenčina</a>
+      </nav>
     </header>
 
     <ul class="projekty">
       <li class="projekt">
-        <h2><a href="mdhist-editor-web/">MDhist – Markdown editor s históriou</a></h2>
-        <p>Markdown editor, ktorý si pamätá celú históriu úprav: návrat k ľubovoľnej verzii, zobrazenie zmien voči zvolenej verzii a uloženie do .md a .mdhist. Rozhranie je po anglicky.</p>
+        <h2><a href="mdhist-editor-web/">MDhist – Markdown editor with revision history</a></h2>
+        <p>A Markdown editor that keeps your full edit history. Restore any revision, see what changed since a selected revision, and save as .md or .mdhist. The interface is in English.</p>
         <div class="odkazy">
-          <a href="mdhist-editor-web/">Otvoriť aplikáciu</a>
-          <a href="https://github.com/radovargic/mdhist-editor-web">Zdrojový kód</a>
+          <a href="mdhist-editor-web/">Open app</a>
+          <a href="https://github.com/radovargic/mdhist-editor-web">Source code</a>
         </div>
       </li>
       <li class="projekt">
         <h2><a href="mermaid-editor-web/">Mermaid Editor</a></h2>
-        <p>Offline vizuálny editor diagramov Mermaid (flowchart), webová aplikácia aj aplikácia pre macOS, po anglicky aj po slovensky.</p>
+        <p>An offline visual editor for Mermaid flowcharts, available as a web app and a macOS app in English and Slovak.</p>
         <div class="odkazy">
-          <a href="mermaid-editor-web/">Otvoriť aplikáciu</a>
-          <a href="https://github.com/radovargic/mermaid-editor-web">Zdrojový kód</a>
+          <a href="mermaid-editor-web/">Open app</a>
+          <a href="https://github.com/radovargic/mermaid-editor-web">Source code</a>
         </div>
       </li>
       <li class="projekt">
         <h2><a href="graphviz-editor-web/">Graphviz Editor</a></h2>
-        <p>Offline vizuálny editor grafov Graphviz (DOT), webová aplikácia aj aplikácia pre macOS, po anglicky aj po slovensky.</p>
+        <p>An offline visual editor for Graphviz (DOT) graphs, available as a web app and a macOS app in English and Slovak.</p>
         <div class="odkazy">
-          <a href="graphviz-editor-web/">Otvoriť aplikáciu</a>
-          <a href="https://github.com/radovargic/graphviz-editor-web">Zdrojový kód</a>
+          <a href="graphviz-editor-web/">Open app</a>
+          <a href="https://github.com/radovargic/graphviz-editor-web">Source code</a>
         </div>
       </li>
       <li class="projekt">
-        <h2><a href="pomocnik-pre-scrabble/">Pomocník pre Scrabble</a></h2>
-        <p>Neoficiálna pomôcka pre slovenský Scrabble: overovanie slov a skladanie slov zo stojana nad slovníkom El Siňo, ktorý si načíta používateľ.</p>
+        <h2><a href="pomocnik-pre-scrabble/">Slovak Scrabble Helper</a></h2>
+        <p>An unofficial tool for Slovak Scrabble. Load the El Siňo dictionary to check words and find what you can play with the tiles on your rack.</p>
         <div class="odkazy">
-          <a href="pomocnik-pre-scrabble/">Otvoriť aplikáciu</a>
-          <a href="https://github.com/radovargic/pomocnik-pre-scrabble">Zdrojový kód</a>
+          <a href="pomocnik-pre-scrabble/">Open app</a>
+          <a href="https://github.com/radovargic/pomocnik-pre-scrabble">Source code</a>
         </div>
       </li>
       <li class="projekt">
-        <h2><a href="minesweeper-logic/">Mínolovka bez hádania</a></h2>
-        <p>Každá hracia plocha sa dá vyriešiť logikou od prvého kliknutia. Hra ponúka nápovedu, vrátenie ťahu a rozhranie v slovenčine aj angličtine.</p>
+        <h2><a href="minesweeper-logic/">No-Guess Minesweeper</a></h2>
+        <p>Every board can be solved by logic from the first click. The game has hints, an undo button, and an interface in English and Slovak.</p>
         <div class="odkazy">
-          <a href="minesweeper-logic/">Hrať</a>
-          <a href="https://github.com/radovargic/minesweeper-logic">Zdrojový kód</a>
+          <a href="minesweeper-logic/">Play</a>
+          <a href="https://github.com/radovargic/minesweeper-logic">Source code</a>
         </div>
       </li>
     </ul>
 
-    <footer>Všetky projekty sú na <a href="https://github.com/radovargic">github.com/radovargic</a>.</footer>
+    <footer>Find all projects at <a href="https://github.com/radovargic">github.com/radovargic</a>.</footer>
   </main>
 </body>
 </html>
